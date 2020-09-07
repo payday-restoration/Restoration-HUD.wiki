@@ -1,5 +1,4 @@
 V9.9.1
-* Added auto updates
 * Fixed  localization
 * Fixed missing buff icon
 * Removed holdout string override 
