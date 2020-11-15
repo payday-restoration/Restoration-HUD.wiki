@@ -1,4 +1,4 @@
-V10
+U200
 * Fixed localization
 * Fixed missing buff icon
 * Removed holdout string override 
@@ -9,3 +9,4 @@ V10
 * Updated HUDStageEndScreen
 * Updated Player Profile Box 
 * Updated for Update 200
+* Reset the options so the HUD is on by default
