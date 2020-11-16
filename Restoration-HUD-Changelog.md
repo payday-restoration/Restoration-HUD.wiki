@@ -1,3 +1,6 @@
+U200 Hotfix
+* Removed leftover code fixes crash
+
 U200
 * Fixed localization
 * Fixed missing buff icon
