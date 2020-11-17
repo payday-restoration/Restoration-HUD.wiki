@@ -1,7 +1,7 @@
 U200 Hotfix 2
-Added Russian translation from Restoration Mod
-Added fallback to English language for missing localization
-Fixed XP ring not showing 
+* Added Russian translation from Restoration Mod
+* Added fallback to English language for missing localization
+* Fixed XP ring not showing 
 
 U200 Hotfix
 * Removed leftover code fixes crash
