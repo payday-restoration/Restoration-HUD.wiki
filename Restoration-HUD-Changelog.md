@@ -1,3 +1,9 @@
+Upcoming Update
+* Remade the HUD textures to be the same resolution as the base game
+* Updated credits menu to it's own file
+* Added Poco Align, Sort and Resize CrimeNet
+* Updated textures for future UI update
+
 U200 Hotfix 2
 * Added Russian translation from Restoration Mod
 * Added fallback to English language for missing localization
