@@ -3,6 +3,11 @@ Upcoming Update
 * Updated credits menu to it's own file
 * Added Poco Align, Sort and Resize CrimeNet
 * Updated textures for future UI update
+* Added voice chat indicator
+* Moved the alpha chat box higher up to prevent overlapping with team panels
+* Improved Big Lobby compatibility
+* Fixed assault tape text overlapping when finishing a wave
+* Fixed error from appearing in alpha presenter, because of a missing string title localization
 
 U200 Hotfix 2
 * Added Russian translation from Restoration Mod
