@@ -1,3 +1,8 @@
+U208.2
+* Added Jiu Feng portrait to alpha loadout UI
+* Updated Point Of No Return text
+* Fixed start_menu.xml startup crash
+
 U202
 * Remade the HUD textures to be the same resolution as the base game
 * Updated credits menu to it's own file
