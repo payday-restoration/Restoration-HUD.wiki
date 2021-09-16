@@ -1,3 +1,8 @@
+U210
+* Added missing level localization
+* Fixed missing macros with alpha profile box
+* Fixed vanilla assault crash
+
 U208.2
 * Added Jiu Feng portrait to alpha loadout UI
 * Updated Point Of No Return text
