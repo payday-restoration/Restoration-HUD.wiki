@@ -1,3 +1,8 @@
+U216.2
+* Added missing level localization
+* Added Leech Perk Deck support
+* Added missing fixes from Restoration Mod
+ 
 U210
 * Added missing level localization
 * Fixed missing macros with alpha profile box
