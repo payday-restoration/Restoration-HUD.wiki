@@ -1,3 +1,7 @@
+U217
+* Added Chinese and Korean localization (Note the font is small atm, will look into fixing at a later date)
+* Added down counter above the callsign icon
+
 U216.2
 * Added missing level localization
 * Added Leech Perk Deck support
