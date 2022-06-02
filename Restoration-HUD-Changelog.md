@@ -1,3 +1,10 @@
+U222
+* Fixed issues with Update 222
+* Fixed some spaces in the alpha profile box
+* Fix the space between the condition icon and name_bg
+* Added missing armor fix option
+* Fixed wave started and wave end popup showing at the same time 
+
 U217
 * Added Chinese and Korean localization (Note the font is small atm, will look into fixing at a later date)
 * Added down counter above the callsign icon
