@@ -1,3 +1,9 @@
+U224
+* Updated localization
+* Added unused color grading
+* Disabled the HUD while using VR
+* Wave panel stays after assault in finished
+
 U222
 * Fixed issues with Update 222
 * Fixed some spaces in the alpha profile box
