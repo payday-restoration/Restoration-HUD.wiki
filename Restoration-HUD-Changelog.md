@@ -1,4 +1,6 @@
-Next
+U230
+* Updated localization and credits
+* Fixed Point Of No Return text getting cutoff in Lost in Transit  
 * Fixed the wave display when playing as client by [LT71](https://github.com/LT71)
 * Fixed the cyrilic font not displaying certain texts when using the alpha HUD
 * Fixed available contracts starting at a negative number
