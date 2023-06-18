@@ -1,3 +1,6 @@
+U237
+* Updated for Update 237
+
 U230
 * Updated localization and credits
 * Fixed Point Of No Return text getting cutoff in Lost in Transit  
