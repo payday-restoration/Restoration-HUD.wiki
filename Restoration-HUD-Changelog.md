@@ -1,3 +1,6 @@
+U238 Hotfix
+* Fixed PDTH Challenges Standalone compatibility
+
 U238
 * Updated for Update 238
 
