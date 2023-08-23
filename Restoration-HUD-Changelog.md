@@ -1,3 +1,7 @@
+U239
+* Added support for missing alpha styled mission briefing contractors
+* Added other fixes to mission briefing screen
+
 U238 Hotfix
 * Fixed PDTH Challenges Standalone compatibility
 
