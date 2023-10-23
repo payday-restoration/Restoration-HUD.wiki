@@ -2,6 +2,7 @@ U240.2
 * Improved the down counter design
 * Added truncated names longer than 23 characters
 * Added Shayu alpha styled mission briefing portrait
+* No more missing waypoints for Alpha UI
 
 U239
 * Added support for missing alpha styled mission briefing contractors
