@@ -1,3 +1,6 @@
+U240.2 Hotfix
+* Fixed alpha interaction been active while been disabled by penguin
+
 U240.2
 * Improved the down counter design
 * Added truncated names longer than 23 characters
