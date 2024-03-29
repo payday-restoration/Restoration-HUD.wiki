@@ -1,3 +1,7 @@
+U240.5
+* Fixed old localization for last completed challenge
+* Increased the text size of heist description in loadouts screen
+
 U240.2 Hotfix
 * Fixed alpha interaction been active while been disabled by penguin
 
