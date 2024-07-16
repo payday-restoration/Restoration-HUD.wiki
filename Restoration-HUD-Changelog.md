@@ -1,3 +1,9 @@
+U240.5 Fix 2
+* Attempt at fixing smaller text in description
+* Fixed the infamy ring not showing in the alpha profile box
+* Fixed the alpha profile box clipping with the alpha newfeed
+* Fixed Buy All Assets clipping with the asset textures
+
 U240.5
 * Fixed old localization for last completed challenge
 * Increased the text size of heist description in loadouts screen
