@@ -1,3 +1,17 @@
+U240.7
+* Added an option to display the newsfeed with the newheists box or just the newsfeed
+* Fixed duplicate color grading options with Custom Color Grading mod
+* Added an option to allow you to set font size of briefings when using Alpha Loadouts
+* Added fallback to English if a string is missing from a different language
+* Updated Russian localization 
+* Added Spanish localization
+* Fixed Transport Harbor blackscreen text
+* Made mutators text in the style of the rest of alpha hud
+* Moved buy all assets button position
+* Fixed the mutators active list been too large
+* Attempt at Health Circle++ compatibility
+* Russian font fix for heist description
+
 U240.5 Fix 2
 * Attempt at fixing smaller text in description
 * Fixed the infamy ring not showing in the alpha profile box
